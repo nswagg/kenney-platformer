@@ -1,0 +1,6 @@
+.venv/
+.venv-platformer/
+__pycache__/
+.idea/
+.pytest_cache/
+*.pyc
